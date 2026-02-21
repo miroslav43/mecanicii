@@ -1,0 +1,1 @@
+"""Mecanicii backend application."""
